@@ -12,8 +12,28 @@ Input:  s = "leetcode", wordDict = ["leet","code"]
 Output: true
 */
 
+import java.util.Arrays;
+import java.util.List;
+
 public class WordBreak {
     public static void main(String[] args) {
-        // TODO: implement wordBreak
+        String s = "leetcode";
+        List<String> wordDict = Arrays.asList("leet", "code");
+        System.out.println(wordBreak(s, wordDict));
+    }
+
+    static boolean wordBreak(String s, List<String> wordDict) {
+        if(s.length() == 0) return true;
+        for(int i =0;i<s.length();i++){
+
+            String prefix = s.substring(0, i+1); 
+            if(wordDict.contains(prefix)){
+                String suffix = s.substring(i+1);
+                if(wordBreak(suffix, wordDict)){
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 }
