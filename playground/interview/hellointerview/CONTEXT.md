@@ -6,12 +6,12 @@ in a header comment and a `TODO: implement` stub.
 
 ## Source
 
-Problem list follows the public Hello Interview DSA pattern track
+Problem list follows the Hello Interview DSA pattern track, including the 15 premium problem titles in its public navigation
 (`hellointerview.com/learn/code`). Scaffolds are original study notes — not a
 copy of premium writeups or visualizations. Use your Hello Interview login for
 explanations; implement here.
 
-## Patterns (77 problems)
+## Patterns (92 problems: 77 public + 15 premium)
 
 | Pattern | Folder | Count |
 | --- | --- | ---: |
@@ -20,17 +20,21 @@ explanations; implement here.
 | Intervals | `intervals/` | 5 |
 | Stack | `stack/` | 5 |
 | Linked List | `linked_list/` | 5 |
-| Binary Search | `binary_search/` | 2 |
-| Heap | `heap/` | 4 |
+| Binary Search | `binary_search/` | 5 |
+| Heap | `heap/` | 5 |
 | Depth-First Search | `dfs/` | 13 |
 | Breadth-First Search | `bfs/` | 8 |
-| Backtracking | `backtracking/` | 4 |
-| Graphs | `graphs/` | 2 |
-| Dynamic Programming | `dynamic_programming/` | 7 |
-| Greedy | `greedy/` | 3 |
+| Backtracking | `backtracking/` | 6 |
+| Graphs | `graphs/` | 6 |
+| Dynamic Programming | `dynamic_programming/` | 10 |
+| Greedy | `greedy/` | 5 |
 | Trie | `trie/` | 2 |
 | Prefix Sum | `prefix_sum/` | 2 |
 | Matrices | `matrices/` | 3 |
+
+## Premium follow-up
+
+The 15 additional problems are in the same pattern folders, identified in each file and linked in README.md. Read the [Shortest Path Algorithms lesson](https://www.hellointerview.com/learn/code/graphs/shortest-path-algorithms) before the four weighted-graph problems. This lesson is not a separate problem. Use your subscription for official explanations; local prompts, examples and hints are independently written.
 
 ## Suggested order
 
